@@ -9,7 +9,7 @@
     "template": "forge/rune_etcher.html",
     "main": "main.py",
     "enabled": true,
-    "download": "https://github.com/codemonstersoftware/forge-rune-etcher/archive/refs/heads/main.zip",
+    "download": "https://github.com/CodemonsterSoftware/MF_Forge_Etcher/archive/refs/tags/v1.0.0.zip",
     "dependencies": {
         "pip": ["numpy", "trimesh"]
     }
